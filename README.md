@@ -3,7 +3,7 @@
 ## Overview
 
 This is a writeup for a 1 day sideproject I wanted to embark on. I'm fairly happy with the progress and will continue this in the coming weeks.
-This readme documents the initial steps toward reverse engineering a consumer-grade AC750 Dual-Band Wi-Fi adapter. The primary objectives are:
+This readme documents the initial steps toward reverse engineering a consumer-grade AV1000 Dual-Band Wi-Fi adapter. The primary objectives are:
 
 * Identify and map hardware components for potential firmware extraction.
 
